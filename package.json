@@ -1,0 +1,27 @@
+{
+  "name": "immutable-audit-log-service",
+  "version": "1.0.0",
+  "description": "a reusable rate-limiting middleware that caps how often any single caller can hit a route, rejects callers who exceed their allowance with the correct signals, and — crucially — keeps working correctly in production, where the service runs as several instances and handles many requests at the same instant.",
+  "license": "ISC",
+  "author": "Vincent",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.0.1",
+    "@types/supertest": "^7.2.0",
+    "supertest": "^7.2.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}
