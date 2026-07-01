@@ -9,7 +9,8 @@
     // See also https://aka.ms/tsconfig/module
     "module": "ESNext",
     "target": "ES2020",
-    "types": [],
+    "types": ["node"],
+    "moduleResolution": "bundler",
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
@@ -41,5 +42,5 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
   },
-  "includes": ["src"]
+  "include": ["src"]
 }

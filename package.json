@@ -1,5 +1,5 @@
 {
-  "name": "immutable-audit-log-service",
+  "name": "rate-limiter-middleware",
   "version": "1.0.0",
   "description": "a reusable rate-limiting middleware that caps how often any single caller can hit a route, rejects callers who exceed their allowance with the correct signals, and — crucially — keeps working correctly in production, where the service runs as several instances and handles many requests at the same instant.",
   "license": "ISC",
@@ -13,10 +13,13 @@
   },
   "dependencies": {
     "dotenv": "^17.4.2",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "ioredis": "^5.11.1",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
+    "@types/ioredis": "^4.28.10",
     "@types/node": "^26.0.1",
     "@types/supertest": "^7.2.0",
     "supertest": "^7.2.2",
