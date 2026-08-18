@@ -51,13 +51,17 @@ flowchart TD
     H --> S["Response Sent to Client"]
     Q --> S
 
-    style A fill:#e1f5ff
-    style E fill:#c8e6c9
-    style P fill:#ffcdd2
-    style Q fill:#ffcdd2
-    style S fill:#fff9c4
-    style J fill:#f3e5f5
-    style K fill:#e0f2f1
+    style A fill:#dbeafe,stroke:#1d4ed8,color:#111827,stroke-width:1.5px
+    style E fill:#dcfce7,stroke:#15803d,color:#111827,stroke-width:1.5px
+    style P fill:#fecdd3,stroke:#be123c,color:#111827,stroke-width:1.5px
+    style Q fill:#fbcfe8,stroke:#9d174d,color:#111827,stroke-width:1.5px
+    style S fill:#fef3c7,stroke:#b45309,color:#111827,stroke-width:1.5px
+    style J fill:#ede9fe,stroke:#7c3aed,color:#111827,stroke-width:1.5px
+    style K fill:#ccfbf1,stroke:#0f766e,color:#111827,stroke-width:1.5px
+    style I fill:#e2e8f0,stroke:#475569,color:#111827,stroke-width:1.5px
+    style D fill:#f1f5f9,stroke:#334155,color:#111827,stroke-width:1.5px
+    style M fill:#f8fafc,stroke:#475569,color:#111827,stroke-width:1.5px
+    style RESULT fill:#fef2f2,stroke:#dc2626,color:#111827,stroke-width:1.5px
 ```
 
 ---
